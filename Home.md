@@ -13,8 +13,7 @@ This lab provides hands-on experience on why Nutanix is the best platform for vi
 * [Category Creation & VM Association](https://github.com/anapat44/NCI-DR-Workshop/wiki/3.-Category-Creation-and-VM-Association)
 * [Create a Protection Policy](https://github.com/anapat44/NCI-DR-Workshop/wiki/4.-Create-a-Protection-Policy)
 * [Create a Recovery Plan](https://github.com/anapat44/NCI-DR-Workshop/wiki/5.-Create-a-Recovery-Plan)
-* [Data Protection & Approval Policy](https://github.com/anapat44/NCI-DR-Workshop/wiki/6.-Data-Protection-and-Approval-Policy)
-* [Failover](https://github.com/anapat44/NCI-DR-Workshop/wiki/7.-Failover)
+* [Failover](https://github.com/anapat44/NCI-DR-Workshop/wiki/6.-Failover)
 
 
 ***
